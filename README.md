@@ -2,7 +2,7 @@
 
 An interactive machine learning web application that classifies Premier League outfield players into tactical archetypes and identifies statistically similar player replacements using per-90 performance data.
 
-**Live Demo:** [View Deployed App](https://YOUR-APP-NAME.streamlit.app) <!-- Update after deploying -->
+**Live Demo:** [View Deployed App](https://pl-scouting-system-qvbbase3ya4pkffzhfj8yo.streamlit.app/) 
 
 <!-- ![Dashboard Preview](assets/dashboard.png) -->
 
